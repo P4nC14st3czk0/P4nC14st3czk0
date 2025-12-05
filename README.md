@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm <a herf='https://www.linkedin.com/in/kamil-dudek-e41916/'>Kamil Dudek</a>
+I'm <i><b><a href='https://www.linkedin.com/in/kamil-dudek-e41916/'>Kamil Dudek</a><b/></i>
 <!--
 **P4nC14st3czk0/P4nC14st3czk0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
